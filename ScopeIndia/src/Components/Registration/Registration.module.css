@@ -1,0 +1,137 @@
+.Main {
+  animation: fadeIn 0.6s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.RegContainer{
+    text-align: center;
+    background-color: #fff;
+    
+
+
+}
+
+.RegContainer h1{
+    color: #eeaf10;
+    font-size: 35px;
+    padding: 7px 15px;
+    display: block;
+    margin-bottom: 10px;
+    background: linear-gradient(60deg, #04145f 0%, rgb(4 13 55) 100%);
+}
+.RegContainer h2{
+    color: #0b238f;
+	font-size: 160%;
+	font-weight: 500;
+    margin: 10px 0 0 0;
+}
+.RegContainer h3{
+    color:#0b27a8;
+    font-size: 120%;
+	font-weight: normal;
+	text-align: justify;
+    padding: 15px;
+	margin-top: -21px;
+   padding-top: 30px;
+}
+
+
+.FormContainer{
+    display: grid;
+	gap: 1px;
+	background-color: #04145f;
+	padding: 10px 5px 10px 5px;
+	grid-template-columns: 33% 33% 33%;
+}
+/* 
+.FormContainer .CommonInput,.CommonLabel{
+    display: block;
+	width: 100%;
+	margin-bottom: 6px;
+
+} */
+
+.FormContainer  input[type="checkbox"],input[type="radio"]{
+     width: 20px;
+    height: 20px;
+    accent-color: gold;
+	margin-top: 4px;
+    vertical-align: middle;
+    margin-bottom: 7px;
+    display: inline;
+    
+}
+
+
+/* .Timing label{
+    margin-right: 15px;
+    display: inline;
+} */
+.Location input[type="radio"]{
+       width: 20px;
+    height: 20px;
+    accent-color: gold;
+    margin-top: 4px;
+    vertical-align: middle;
+    margin-bottom: 7px;
+    
+}
+
+.FormContainer  input[type="text"],input[type="email"],input[type="tel"],select,input[type="date"]{
+    border: 1px solid #c3ad23!important;
+	background-color: #F5F5F5;
+	font-size: 16px!important;
+	padding: 10px;
+	width: 94% !important;;
+}
+
+.FormContainer div{
+        background-color: #ffffff;
+    color: #14267c;
+    text-align: left;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 5px;
+    font-weight: normal;
+    border: 2px solid #c7ac20;
+    
+}
+
+.FormContainer .submit{
+	border: none;
+	background-color: transparent;
+	grid-column: span 3;
+	text-align: center;
+}
+
+.FormContainer .submit button{
+	font-size: 200%;
+    background: linear-gradient(100deg, #8b8a8a, #acacac);
+    color: white;
+    box-shadow: white 2px 2px 10px;
+    padding: 10px;
+    border: 2px solid gold;
+    text-shadow: blue 2px 1px 5px;
+	cursor: pointer;
+}
+
+input{
+    inline-size: none;
+}
+
+
+
+.flexSec{
+    display: flex;
+    flex-direction: row;
+}

@@ -1,0 +1,244 @@
+.Main {
+  animation: fadeIn 0.6s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.PageIntro h1{
+    
+    font-family: Viga;
+    color: #eeaf10;
+    font-size: 35px;
+    background: linear-gradient(60deg, #04145f 0%, rgb(4 13 55) 100%);
+    padding: 7px 15px;
+    display: block;
+    margin: -35px 0px 0px 0px;
+    font-weight: normal;
+    border-top: 1.5px solid #c7ac20;
+	border-bottom: 1.5px solid #c7ac20;
+
+}
+.PageIntro{
+    margin: 30px 0 0 0;
+    background: linear-gradient(45deg, #e2e2e2, #fff);
+    text-align: center;
+	/*background-color: #fff9dc;*/
+	background-color: #fff;
+}
+
+.imagegridhome {
+    display: grid;
+    gap: 0;
+    grid-template-columns: repeat(8, 1fr);
+    place-items: center;
+	padding: 15px 0px 0px 0px;
+	margin: 0px !important;
+	background: linear-gradient(45deg, #e2e2e2, #fff);
+}
+
+.gridimagehome {
+    /* max-width: 100%; */
+    height: auto;
+	max-width: 50%;
+}
+.CertificationPart{
+    text-align: center;
+	border-top: 5px solid #04145f;
+	padding: 15px 0px 20px 0px;
+	background: linear-gradient(45deg, #e2e2e2, #fff);
+}
+.CertificationPart h4{
+    color: #04145f;
+	font-size: 19px;
+	margin-top: 5px;
+	font-weight: normal;
+	margin: 0px !important;
+}
+
+.Intro{
+    background: linear-gradient(90deg, rgb(11 23 81) 0%, rgb(10 29 121) 31%);
+    padding: 10px 60px;
+    text-align: center;
+}
+.Intro .Text{
+    padding: 50px 10px;
+}
+.Intro .Text h2{
+    color: rgb(255, 191, 30);
+    font-size: 51px;
+    padding-bottom: 25px;
+}
+
+.Intro .Text h3{
+    color: rgb(255, 255, 255);
+    font-size: 35.5px;
+}
+
+.Intro .Text p{
+    color: rgb(255, 255, 255);
+    text-align: justify;    
+    line-height: 25px;
+    letter-spacing: 1.5px;
+    font-size: 15px;
+    padding-top: 20px;
+
+}
+ h4{
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+.Story{
+    text-align: center;
+    padding: 50px 10px;
+}
+.StorySec{
+    display: flex;
+    padding: 30px 60px;
+}
+.RightStory{
+    width: 50%;
+}
+.RightStory .Found,.Evolution,.Growth{
+    width: 90%;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.RightStory .Found img{
+    margin-top: 30px;
+}
+.RightStory h4,p{
+    text-align: left;
+    line-height: 25px;
+    
+}
+.RightStory h4{
+    color: rgb(0, 0, 114);
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+.RightStory p{
+    color:rgb(3, 3, 147)
+}
+
+
+.LeftStory{
+    width: 50%;
+    text-align: start;
+}
+
+.ImgDiv img{
+    width: 650px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    border-radius: 10px;
+
+}
+.wrapper {
+  position: relative;
+  width: 650px;
+  padding: 30px 0;
+  height: 100%;
+}
+
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin-left: 30px;
+  height: 280px;
+  width: 99%;
+  background-color: #2563eb; 
+  border-radius: 10px;
+  z-index: 1;
+  text-align: end;
+  
+}
+
+
+.successCard {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  width: 99%;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.icon {
+  width: 55px;
+  height: 55px;
+  background: #e0ecff;
+  color: #2563eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.item h4 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #00133f;
+}
+
+.item p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #002d6d;
+}
+
+.Impact{
+    width: 95%;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: start;
+    background-color: #ffffff;
+}
+.Impact h4{
+    color: rgb(0, 0, 114);
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+.Impact p{
+    color:rgb(3, 3, 147)
+    
+}
+
+
+
+

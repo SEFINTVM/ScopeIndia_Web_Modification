@@ -1,0 +1,42 @@
+
+.Footer{
+    border-top: 10px solid goldenrod;
+    padding: 10px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+	min-height: 71px;
+	background: #0a1d7b url("../images/scopeindia-blue-bkg.webp") repeat-x;
+	line-height: 21px;
+}
+
+.Footer a{
+    text-decoration: none;
+	color: 	whitesmoke;
+	/* font-size: 12px; */
+	padding: 5px 10px;
+    margin: 0px 10px 10px 0px;
+}
+
+.Footer p{
+    display: block;
+	margin: 14px;
+}
+
+.Footer .FooterLine{
+    font-size:14px;
+}
+.Footer .FooterLine a{
+    font-size:inherit;
+    margin:0px;
+    padding:10px 10px;
+    
+}
+.Footer .FooterLine span{
+   font-size:inherit;
+    margin:0px;
+    padding-left:10px;
+}
